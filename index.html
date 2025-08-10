@@ -1,0 +1,692 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YouTube</title>
+   
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+     <link rel="icon" type="image/png" href="./icons8-youtube-48.png"/>
+
+<!-- Bootstrap CSS & Icons -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+      <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+   <link href="style.css" rel="stylesheet">
+
+</head>
+<body style="background-color: #000; color: white;">
+
+
+  <!-- Navbar -->
+  <nav class="navbar  fixed-top bg-black text-white px-3" role="navigation" aria-label="Main navigation">
+    <div class="container-fluid d-flex justify-content-between align-items-center">
+
+      <!-- Left: Sidebar Toggle + Logo -->
+      <div class="d-flex align-items-center gap-3">
+        <button class="navbar-toggler text-white border-0" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+          <i class="bi bi-list fs-3 text-white"></i>
+        </button>
+        <a class="navbar-brand" href="#">
+          <img src="images.png" alt="YouTube Logo" style="width: 120px;">
+        </a>
+      </div>
+
+      <!-- Center: Search Bar (Desktop Only) -->
+      <form class="d-none d-md-flex align-items-center" style="width: 600px;">
+        <input type="text" class="form-control rounded-start-pill text-light bg-dark border-secondary" placeholder="Search.." aria-label="Search">
+        <button class="btn btn-outline-secondary rounded-end-pill border-start-0" type="submit" aria-label="Submit search" >
+          <i class="bi bi-search"></i>
+        </button>
+        <button class="btn btn-dark ms-2 rounded-circle mic-btn" type="button" aria-label="Voice search">
+          <i class="bi bi-mic-fill"></i>
+        </button>
+      </form>
+
+      <!-- Center: Search Icon (Mobile Only) -->
+      <div class="d-md-none">
+        <button class="btn btn-dark" aria-label="Open search">
+          <i class="bi bi-search fs-5"></i>
+        </button>
+      </div>
+
+      <!-- Right: Create, Bell, Profile -->
+      <div class="d-flex align-items-center gap-3">
+        <button class="btn btn-dark text-white d-none d-md-flex align-items-center gap-2" type="button">
+          <i class="bi bi-plus-lg"></i> Create
+        </button>
+        <i class="bi bi-bell fs-5 text-light" title="Notifications" role="button" aria-label="Notifications"></i>
+        <img class="rounded-circle" src="https://yt3.ggpht.com/yti/ANjgQV8jp67yZOjw7UnkHPp8kqCIMli0TIqaqL6uJoCvwdGy=s108-c-k-c0x00ffffff-no-rj" width="32" height="32" alt="Profile">
+      </div>
+
+    </div>
+
+<div class="mic-div">
+  <p class="mic-para">Search with your voice</p>
+</div>
+  </nav>
+
+  <!-- Offcanvas Sidebar -->
+  <div class="offcanvas offcanvas-start bg-dark text-white" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel" style="width: auto;">
+    <div class="offcanvas-header">
+      <h5 class="offcanvas-title" id="offcanvasNavbarLabel">Menu</h5>
+      <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body" style="background-color: black;">
+      <ul class="navbar-nav flex-column ">
+        <li class="nav-item p-0">
+          <a class="nav-link text-white" href="#"><i class="bi bi-house-door me-2" ></i> Home</a>
+        </li>
+        <li class="nav-item p-0">
+          <a class="nav-link text-white" href="#"><i class="bi bi-fire me-2"></i> Trending</a>
+        </li>
+        <li class="nav-item p-0">
+          <a class="nav-link text-white" href="#"><i class="bi bi-collection-play me-2"></i> Subscriptions</a>
+        </li>
+  
+        <hr>
+ 
+          <h6>You</h6>
+
+         <li class="nav-item p-0">
+          <a class="nav-link text-white" href="#"><i class="bi bi-clock-history me-2"></i> History</a>
+        </li>
+         <li class="nav-item p-0 ">
+          <a class="nav-link text-white" href="#"><i class="bi bi-music-note-list me-2"></i>Playlist</a>
+        </li>
+         <li class="nav-item p-0">
+          <a class="nav-link text-white" href="#"><i class="bi bi-stopwatch me-2"></i>Watch Later</a>
+        </li>
+        <li class="nav-item p-0">
+          <a class="nav-link text-white" href="#"><i class="bi bi-hand-thumbs-up me-2"></i>Liked Videos</a>
+        </li>
+        <hr>
+
+
+       <h6>Explore</h6>
+        <li class="nav-item p-0">
+          <a class="nav-link text-white" href="#"><i class="bi bi-bag-check me-2"></i> Shopping</a>
+        </li>
+        <li class="nav-item p-0">
+          <a class="nav-link text-white" href="#"><i class="bi bi-music-note-beamed me-2"></i>Music</a>
+        </li>
+        <li class="nav-item p-0">
+          <a class="nav-link text-white" href="#"><i class="bi bi-film me-2"></i>Films</a>
+        </li>
+        <li class="nav-item p-0">
+          <a class="nav-link text-white" href="#"><i class="bi bi-trophy me-2"></i>Sports</a>
+        </li>
+        <li class="nav-item p-0">
+          <a class="nav-link text-
+          <li class="nav-item">
+          <a class="nav-link text-white" href="#"><i class="bi bi-controller me-2"></i>Gaming</a>
+        </li>
+        <li class="nav-item p-0">
+          <a class="nav-link text-white" href="#"><i class="bi bi-newspaper me-2"></i>News</a>
+        </li>
+          <hr>
+          <li class="nav-item p-0">
+          <a class="nav-link text-white" href="#"><i class="bi bi-gear me-2"></i>Setting</a>
+        </li>
+        <li class="nav-item p-0">
+          <a class="nav-link text-white" href="#"><i class="bi bi-flag me-2"></i>Report history</a>
+        </li>
+        <li class="nav-item p-0">
+          <a class="nav-link text-white" href="#"><i class="bi bi-question-circle me-2"></i>Help</a>
+        </li>
+        <li class="nav-item p-0">
+          <a class="nav-link text-white" href="#"><i class="bi bi-info-square me-2"></i>Send feedback</a>
+        </li>
+        
+      
+        
+          
+      </ul>
+      <hr>
+      <p class="text-secondary" style="font-size: 0.80rem;">Our mission is to give everyone <br>a voice and show them the world.<br>
+
+We believe that everyone deserves <br>to have a voice, and that the world<br> is a better place when we listen, <br>shareand  build community through <br>our stories</p>
+<p class="text-secondary" style="font-size: 1rem;">© 2025 Google LLC
+</p>
+    </div>
+  </div>
+
+
+
+
+
+</div>
+
+
+
+    <div class="category-bar d-flex overflow-auto gap-3 px-5   py-2 scrollnav">
+        
+  <button class="btn btn-outline-light btn-sm rounded-pill" style="margin-left: 59px;">All</button>
+  <button class="btn btn-outline-light btn-sm rounded-pill">Music</button>
+  <button class="btn btn-outline-light btn-sm rounded-pill">Movies</button>
+  <button class="btn btn-outline-light btn-sm rounded-pill">Gaming</button>
+  <button class="btn btn-outline-light btn-sm rounded-pill">Live</button>
+  <button class="btn btn-outline-light btn-sm rounded-pill">News</button>
+  <button class="btn btn-outline-light btn-sm rounded-pill">Sports</button>
+  <button class="btn btn-outline-light btn-sm rounded-pill">Education</button>
+  <button class="btn btn-outline-light btn-sm rounded-pill">Comedy</button>
+  <button class="btn btn-outline-light btn-sm rounded-pill">Technology</button>
+  <button class="btn btn-outline-light btn-sm rounded-pill">Fashion</button>
+   <button class="btn btn-outline-light btn-sm rounded-pill">Playlist</button>
+  <button class="btn btn-outline-light btn-sm rounded-pill">Mr Bean</button>
+  <button class="btn btn-outline-light btn-sm rounded-pill">wbkids</button>
+  <button class="btn btn-outline-light btn-sm rounded-pill">Food</button>
+  <button class="btn btn-outline-light btn-sm rounded-pill">4K resolution</button>
+  <button class="btn btn-outline-light btn-sm rounded-pill">Oggy and the cockroaches</button>
+  <button class="btn btn-outline-light btn-sm rounded-pill">Grid</button>
+  <button class="btn btn-outline-light btn-sm rounded-pill">JavaScript</button>
+  <button class="btn btn-outline-light btn-sm rounded-pill">recently Uploaded</button>
+  <button class="btn btn-outline-light btn-sm rounded-pill">New to you</button>
+  <button class="btn btn-outline-light btn-sm rounded-pill">Fashion</button>
+    <button class="btn btn-outline-light btn-sm rounded-pill">Food</button>
+  <button class="btn btn-outline-light btn-sm rounded-pill">4K resolution</button>
+  <button class="btn btn-outline-light btn-sm rounded-pill">Oggy and the cockroaches</button>
+  <button class="btn btn-outline-light btn-sm rounded-pill">Grid</button>
+  <button class="btn btn-outline-light btn-sm rounded-pill">JavaScript</button>
+  <button class="btn btn-outline-light btn-sm rounded-pill">recently Uploaded</button>
+  <button class="btn btn-outline-light btn-sm rounded-pill">New to you</button>
+  <button class="btn btn-outline-light btn-sm rounded-pill">Fashion</button>
+</div>
+
+
+ </div> 
+
+ <main>
+<div >
+
+ <!-- Sidebar  -->
+  <div class="side-section p-2 d-none d-md-block" style="width: auto; background-color: black;">
+
+<div class="nav-item  rounded text-center p-3 g-0 " style="width: auto;">
+  <div class="d-flex flex-column align-items-center">
+    <!-- <i class="bi bi-house-fill text-white text-center mb-1" style="font-size: 1.3rem;"></i> -->
+     <svg xmlns="http://www.w3.org/2000/svg" x="0px"style="width: 24px; height: 24px; fill:#FFFFFF;" y="0px" width="100" height="100" viewBox="0 0 24 24">
+    <path d="M 12 2 A 1 1 0 0 0 11.289062 2.296875 L 1.203125 11.097656 A 0.5 0.5 0 0 0 1 11.5 A 0.5 0.5 0 0 0 1.5 12 L 4 12 L 4 20 C 4 20.552 4.448 21 5 21 L 9 21 C 9.552 21 10 20.552 10 20 L 10 14 L 14 14 L 14 20 C 14 20.552 14.448 21 15 21 L 19 21 C 19.552 21 20 20.552 20 20 L 20 12 L 22.5 12 A 0.5 0.5 0 0 0 23 11.5 A 0.5 0.5 0 0 0 22.796875 11.097656 L 12.716797 2.3027344 A 1 1 0 0 0 12.710938 2.296875 A 1 1 0 0 0 12 2 z"></path>
+</svg>
+    <p class="mb-0 fw-bold text-white text-center fw-bold" style="font-size: 0.65rem;">Home</p>
+  </div>
+</div>
+    <div class="nav-item d-flex align-items-center g-1">
+      <div class="d-flex flex-column align-items-center">
+      <!-- <i class="bi bi-play-btn " style="font-size: 1.3rem;"></i> -->
+   <svg xmlns="http://www.w3.org/2000/svg" x="0px" y="0px"  style="width: 24px; height: 24px;" width="100" height="100" viewBox="0,0,256,256"
+style="fill:#FFFFFF;">
+<g fill="#ffffff" fill-rule="nonzero" stroke="none" stroke-width="1" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="10" stroke-dasharray="" stroke-dashoffset="0" font-family="none" font-weight="none" font-size="none" text-anchor="none" style="mix-blend-mode: normal"><g transform="scale(10.66667,10.66667)"><path d="M15.88672,1c-0.91259,0 -1.80903,0.22864 -2.59961,0.65625l-7.7207,4.06445v-0.00195c-1.80265,0.94645 -2.92969,2.81353 -2.92969,4.84766c0,1.3451 0.58584,2.51599 1.41016,3.48047c-0.83077,0.97472 -1.41016,2.14901 -1.41016,3.47461c0,3.01119 2.4651,5.47852 5.47656,5.47852c0.91711,0 1.81548,-0.2269 2.60352,-0.6582l7.57617,-3.98828l-0.0332,0.01563c1.89194,-0.90916 3.10352,-2.83724 3.10352,-4.93555c0,-1.3451 -0.58584,-2.51599 -1.41016,-3.48047c0.83077,-0.97473 1.41016,-2.14901 1.41016,-3.47461c0,-3.01119 -2.4651,-5.47852 -5.47656,-5.47852zM15.88672,3c1.92654,0 3.47656,1.55171 3.47656,3.47852c0,1.07146 -0.47433,2.04371 -1.2832,2.69922l-0.95898,0.77734l0.95898,0.77734c0.79153,0.64098 1.2832,1.61207 1.2832,2.70117c0,1.3217 -0.77864,2.55997 -1.9707,3.13281l-0.01562,0.00781l-7.61328,4.00977l-0.00586,0.00391c-0.47996,0.26271 -1.06164,0.41211 -1.64453,0.41211c-1.92654,0 -3.47656,-1.5517 -3.47656,-3.47852c0,-1.07146 0.47433,-2.04371 1.2832,-2.69922l0.95898,-0.77734l-0.95898,-0.77734c-0.79153,-0.64098 -1.2832,-1.61207 -1.2832,-2.70117c0,-1.29987 0.70603,-2.47062 1.85938,-3.07617h0.00195l7.73438,-4.07227l0.00586,-0.00391c0.49097,-0.2658 1.07167,-0.41406 1.64844,-0.41406zM10,9v6l5,-3z"></path></g></g>
+</svg>
+      <p class="mb-0 fw-bold"style="font-size: 0.65rem;">Shorts</p>
+      </div>
+    </div>
+
+    <div class="nav-item  d-flex align-items-center gap-2 p-0">
+      <div class="d-flex flex-column align-items-center">
+      <i class="bi bi-collection-play " style="font-size: 1.3rem;"></i>
+      <p class="mb-0 fw-bold" style="font-size: 0.65rem;">Subscriptions</p>
+    </div>
+    </div>
+
+    <div class="nav-item  d-flex align-items-center gap-2">
+   <div class="d-flex flex-column align-items-center">
+      <i class="bi bi-person-circle"style="font-size: 1.3rem;" ></i>
+      <p class="mb-0 fw-bold" style="font-size: 0.65rem;">You</p>
+    </div> 
+</div>
+
+  </div>
+
+  
+  <!-- <div class="nav-item">
+ <i class="bi bi-house"></i>
+  <p>Home</p>
+</div>
+
+
+  <div class="nav-item">
+ <i class="bi bi-play-btn "></i>
+  <p>Shorts</p>
+</div>
+
+  <div class="nav-item">
+ <i class="bi bi-house"></i>
+  <p>Subscriptions</p>
+</div>
+
+  <div class="nav-item">
+ <i class="bi bi-house"></i>
+  <p>You</p>
+</div>  -->
+
+   
+
+
+
+<div class="container-fluid w-sm-100">
+<div class="row video-section m-5 p-5 g-3" style="background-color: #000; color: white;">
+  <!-- 1 -->
+
+  <div class="promo-container  col-12 col-sm-6 col-md-4">
+    <div class="promo-img ">
+      <div class="ratio ratio-16x9">
+      <a href="https://store.google.com/in/category/phones?hl=en-IN&pli=1"><i class="bi bi-box-arrow-in-up-right arrow"></i></a>
+      </div>
+    </div>
+    <div class="d-flex align-items-start gap-2 mt-2">
+      <img class="rounded-pill icon1 img-fluid" src="https://yt3.googleusercontent.com/FS17Q3BeLms8niXafHAzLvuOoAq3hmkF0n8G4L3baNGVwl0WVmJU04LNInBRIPD6NLAWOIZ8d90=s160-c-k-c0x00ffffff-no-rj">
+      <h6>Powered by the Google Tensor G5 chip (3nm process)</h6>
+      
+    </div>
+    <p>Sponsored <span>Google India</span></p>
+
+</div>
+<!-- 2 -->
+ <div class="col-12 col-sm-6 col-md-4">
+  <div class="ratio ratio-16x9" >
+<iframe 
+  src="https://www.youtube-nocookie.com/embed/03u4xyj0TH4?autoplay=1&si=pudhNQjTHKO-pjgb"
+  title="YouTube video player"
+  frameborder="0"
+  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+  referrerpolicy="strict-origin-when-cross-origin"
+  allowfullscreen>
+</iframe>
+</div>
+  <div>
+<div class="d-flex align-items-start gap-2 mt-2">
+  
+   <img class="rounded-pill icon1 img-fluid  " src="https://yt3.googleusercontent.com/CvgBA1ypUZNxOjiCX0l1V2FbAm7oSDPZE4YkMvkpT_4iLXQ3IXWVtBgWnznHxgtcUoj50TXqZA=s160-c-k-c0x00ffffff-no-rj">
+   <h6 class="text-light">Wednesday: Season 2 | Official Trailer | Netflix| Part 1 is coming on August 6th. Part 2 is coming on September 3rd. Only on Netflix.</h6>
+   <button class="threedot text-white">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-three-dots-vertical" viewBox="0 0 16 16">
+  <path d="M9.5 13a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0m0-5a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0m0-5a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0"/>
+</svg>
+      </button>
+
+
+</div>
+  <a href="https://youtube.com/@Netflix" class="text-white alink">Netflix
+
+</a>
+  <p class="text-white">
+31.4M subscribers
+•
+8.2K video
+</p>
+  </div>
+
+
+</div>
+<!-- 3 -->
+ <div class="col-12 col-sm-6 col-md-4">
+  <div class="ratio ratio-16x9">
+<iframe  src="https://www.youtube.com/embed/Norwp60dPSM?si=eOihHD84u3VLl5y2" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+  <div>
+<div class="d-flex align-items-start gap-2 mt-2">
+  
+   <img class="rounded-pill icon1 img-fluid  mt-2" src="https://yt3.googleusercontent.com/462Ig6H140bHuXIZURSEx5i8-yWt7mZGnztPa2ktwgnk-8csAt_GVhjYlczNMi5FfszeciXo=s160-c-k-c0x00ffffff-no-rj">
+   <h6 class="text-light">
+JD's Swag Entry In Juvenile | Master |Vijay |Vijay Sethupathi |Malavika | Anirudh | Lokesh Kanagaraj</h6>
+   <button class="threedot text-white">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-three-dots-vertical" viewBox="0 0 16 16">
+  <path d="M9.5 13a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0m0-5a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0m0-5a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0"/>
+</svg>
+      </button>
+
+
+</div>
+  <a href="https://youtube.com/@sevanscreenstudio" class="text-white alink">Seven Screen Studio
+</a>
+  <p class="text-white">
+15.1M subscribers.233K videos
+</p>
+  </div>
+
+
+</div>
+<!-- 4 -->
+<div class="col-12 col-sm-6 col-md-4">
+<div class="ratio ratio-16x9">
+<iframe  src="https://www.youtube.com/embed/l0yU-mcCM9I?si=3rp1vzCNW2QdAnDR" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
+<div>
+<div class="d-flex align-items-start gap-2 mt-2">
+  
+   <img class="rounded-pill icon1 img-fluid" src="https://yt3.googleusercontent.com/8ZTGhavHeblkQAgbaZslJRaELefuRuEHwkCEu2uH4et3U7aPENC95z2fe1Tbxu63ssJYJGtOCQ=s160-c-k-c0x00ffffff-no-rj">
+   <h6 class="text-light">Thaniye Mizhikal | Guppy Malayalam Movie | Tovino Thomas | E4 Entertainment
+</h6>
+   <button class="threedot text-white">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-three-dots-vertical" viewBox="0 0 16 16">
+  <path d="M9.5 13a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0m0-5a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0m0-5a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0"/>
+</svg>
+      </button>
+
+
+</div>
+  <a href="https://youtube.com/@E4Entertainment" class="text-white alink">E4Entertainment
+</a>
+  <p class="text-white">
+
+
+
+•
+662K subscribers
+•
+170 video
+</p>
+  </div>
+
+
+</div>
+<!-- 5 -->
+  <div class="col-12 col-sm-6 col-md-4">
+  <div class="ratio ratio-16x9">
+<iframe  src="https://www.youtube.com/embed/lgLkcII1zVQ?si=WVvZny4OZrBciMVH" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe> </div>
+  <div>
+<div class="d-flex">
+  
+   <img class="rounded-pill icon1 img-fluid" src="https://yt3.googleusercontent.com/HtYwM2Ds6BfkhrXEbSDHAluXN05xNhV-uZcs3dczTeTZWimziJNse9inICqY_7LcIrhwm9n4WHE=s160-c-k-c0x00ffffff-no-rj">
+   <h6 class="text-light">Learn How to Make Authentic Chicken Mandi Recipe at Home | Arabian Chicken Mandi | Cookd
+</h6>
+   <button class="threedot text-white">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-three-dots-vertical" viewBox="0 0 16 16">
+  <path d="M9.5 13a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0m0-5a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0m0-5a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0"/>
+</svg>
+      </button>
+
+
+</div>
+  <a href="https://youtube.com/@Cookd" class="text-white alink">
+
+Cookd
+
+</a>
+  <p class="text-white">
+3.72M subscribers
+•
+3.3K videos
+
+</p>
+  </div>
+
+
+</div>
+ 
+  <!-- 6 -->
+    <div class="col-12 col-sm-6 col-md-4">
+ <div class="ratio ratio-16x9">
+  <iframe  src="https://www.youtube.com/embed/OXHTlMPbX7o?si=1_MBV8P2hW9Jif_u" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+ </div>
+  <div>
+<div class="d-flex align-items-start gap-2 mt-2">
+  
+   <img class="rounded-pill icon1 img-fluid" src="https://yt3.googleusercontent.com/ytc/AIdro_kdFSFaUrMKl1-R4r1J2XUBvWPTZJfUTCD4Y16SSczWCP4=s160-c-k-c0x00ffffff-no-rj">
+   <h6 class="text-light">
+Powerhouse - Official Lyric Video | Coolie | Superstar Rajinikanth | Sun Pictures | Lokesh | Anirudh
+</h6>
+   <button class="threedot text-white">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-three-dots-vertical" viewBox="0 0 16 16">
+  <path d="M9.5 13a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0m0-5a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0m0-5a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0"/>
+</svg>
+      </button>
+
+
+</div>
+  <a href="https://youtube.com/@SunTv" class="text-white alink">
+SunTv
+</a>
+  <p class="text-white">
+30.8M subscribers
+•
+138K videos
+</p>
+  </div>
+</div>
+
+    <!-- 7 -->
+ <div class="col-12 col-sm-6 col-md-4">
+  <div class="ratio ratio-16x9">
+    
+<iframe 
+  src="https://www.youtube.com/embed/5oH9Nr3bKfw?mute=1&modestbranding=1&rel=0&showinfo=0"
+  title="YouTube video player"
+  frameborder="0"
+  allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+  referrerpolicy="strict-origin-when-cross-origin"
+  allowfullscreen>
+</iframe>
+ </div> 
+  <div>
+<div class="d-flex align-items-start gap-2 mt-2">
+  
+   <img class="rounded-pill icon1 img-fluid" src="https://yt3.googleusercontent.com/R2KYxsEnGbM3nEp_VzD0dA8zkn_APB6Kil0TOCWQpNR5RcfcSOt9DYnT0MgbckxWfeNEpj3CvA=s160-c-k-c0x00ffffff-no-rj">
+   <h6 class="text-light">Tom & Jerry | A Bit of Fresh Air! | Classic Cartoon Compilation | @WB Kids</h6>
+   <button class="threedot text-white">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-three-dots-vertical" viewBox="0 0 16 16">
+  <path d="M9.5 13a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0m0-5a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0m0-5a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0"/>
+</svg>
+      </button>
+
+
+</div>
+  <a href="https://youtube.com/@wbkids?si=5DsSS7L7Dl95O3jj" class="text-white alink">wbkids
+</a>
+  <p class="text-white">
+29.8M subscribers•2.5K videos</p>
+  </div>
+
+
+</div>
+<!-- 8 -->
+
+    <div class="col-12 col-sm-6 col-md-4">
+ <div class="ratio ratio-16x9">
+<iframe 
+  src="https://www.youtube.com/embed/VPeg1KjNoGc?mute=1&modestbranding=1&rel=0&showinfo=0" 
+  title="YouTube video player" 
+  frameborder="0" 
+  allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+  referrerpolicy="strict-origin-when-cross-origin" 
+  allowfullscreen>
+</iframe> 
+</div>
+  <div>
+<div class="d-flex align-items-start gap-2 mt-2">
+  
+   <img class="rounded-pill icon1 img-fluid" src="https://yt3.googleusercontent.com/ytc/AIdro_lcj8idHNsaTiTITY2vWQD6gaxZ6ITkpQPaLVskaDMyiml9=s160-c-k-c0x00ffffff-no-rj">
+   <h6 class="text-light">Trump Tariffs | Trump Imposes Additional 25% Tariff On India, Trade Deal Hangs By A Thread</h6>
+   <button class="threedot text-white">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-three-dots-vertical" viewBox="0 0 16 16">
+  <path d="M9.5 13a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0m0-5a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0m0-5a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0"/>
+</svg>
+      </button>
+
+
+</div>
+  <a href="https://youtube.com/@NDTV" class="text-white alink">NDTV
+</a>
+  <p class="text-white">
+15.1M subscribers.233K videos
+</p>
+  </div>
+
+
+</div>
+
+
+<!-- 9 -->
+
+  <div class="col-12 col-sm-6 col-md-4">
+<div class="ratio ratio-16x9">
+  <iframe  src="https://www.youtube.com/embed/yhB3BgJyGl8?si=SOdxLFEjDg1yIim6" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
+  <div>
+<div class="d-flex align-items-start gap-2 mt-2">
+  
+   <img class="rounded-pill icon1 img-fluid" src="https://yt3.googleusercontent.com/nxYrc_1_2f77DoBadyxMTmv7ZpRZapHR5jbuYe7PlPd5cIRJxtNNEYyOC0ZsxaDyJJzXrnJiuDE=s160-c-k-c0x00ffffff-no-rj">
+   <h6 class="text-light">7 Days Stranded At Sea|New MrBeast or MrBeast Gaming video every single Saturday at noon eastern time!
+</h6>
+   <button class="threedot text-white">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-three-dots-vertical" viewBox="0 0 16 16">
+  <path d="M9.5 13a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0m0-5a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0m0-5a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0"/>
+</svg>
+      </button>
+
+
+</div>
+  <a href="https://youtube.com/@MrBeast" class="text-white alink">
+MrBeast
+</a>
+  <p class="text-white">
+420M subscribers
+•
+893 videos
+</p>
+  </div>
+
+
+</div>
+<!-- 10 -->
+ <div class="col-12 col-sm-6 col-md-4">
+  <div class="ratio ratio-16x9">
+<iframe  src="https://www.youtube.com/embed/QIC-7QFHGdo?si=A9Vw4bcWo6K8HP4f" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe> 
+</div>
+  <div>
+<div class="d-flex align-items-start gap-2 mt-2">
+  
+   <img class="rounded-pill icon1 img-fluid" src="https://yt3.googleusercontent.com/ytc/AIdro_k72pHUJvT6DXXMgBYHRmkllkMn1f4ZLaSZm8FepwbOmv8=s160-c-k-c0x00ffffff-no-rj">
+   <h6 class="text-light">
+
+IN
+
+Skip navigation
+Search
+
+
+
+Create
+
+
+Avatar image
+A Perfect Morning with Nila & Nitara | Cooking + Art + Baby Time 🦖
+</h6>
+   <button class="threedot text-white">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-three-dots-vertical" viewBox="0 0 16 16">
+  <path d="M9.5 13a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0m0-5a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0m0-5a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0"/>
+</svg>
+      </button>
+
+
+</div>
+  <a href="https://youtube.com/@Pearle" class="text-white alink">
+Pearle Maaney
+</a>
+  <p class="text-white">
+4.13M subscribers
+•
+734 videos
+</p>
+  </div>
+
+
+</div>
+<!-- .. -->
+ <!-- 11 -->
+  <div class="col-12 col-sm-6 col-md-4">
+    <div class="ratio ratio-16x9">
+<iframe  src="https://www.youtube.com/embed/a5GP5bGOP4s?si=ZpaJF8CaVJ0kE4bp" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
+  <div>
+<div class="d-flex align-items-start gap-2 mt-2">
+  
+   <img class="rounded-pill icon1 img-fluid" src="https://yt3.googleusercontent.com/0Fdr9VvGD6m2btjG4U_p7MHo0opqjvvaxPur9iprKxZkYNy3-4cRJ5Xwaf-TME98OT2LNP9W4Q=s160-c-k-c0x00ffffff-no-rj">
+   <h6 class="text-light">Semester End Alaparaigal - Nakkalites|
+Watch our best Tamil troll videos, political satire videos, and comedy dialogues to keep you entertained.
+</h6>
+   <button class="threedot text-white">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-three-dots-vertical" viewBox="0 0 16 16">
+  <path d="M9.5 13a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0m0-5a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0m0-5a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0"/>
+</svg>
+      </button>
+
+
+</div>
+  <a href="https://youtube.com/@NakkalitesTamil" class="text-white alink">
+Nakkalites
+</a>
+  <p class="text-white">
+
+
+
+•
+5.55M subscribers
+•
+1.7K videos
+</p>
+  </div>
+
+
+</div>
+<!-- .. -->
+ <!-- 12 -->
+  <div class="col-12 col-sm-6 col-md-4">
+    <div class="ratio ratio-16x9">
+<iframe  src="https://www.youtube.com/embed/1ruBe7gT6ZY?si=pfaUP80QxmpeJecM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
+  <div>
+<div class="d-flex align-items-start gap-2 mt-2">
+  
+   <img class="rounded-pill icon1 img-fluid" src="https://yt3.googleusercontent.com/kKligBYnjY6CoaHD400siGn60mPdzQso_27JF4wroJ8Af1W9KzyBH5t9xOwRx9NieXH8CSpASm0=s160-c-k-c0x00ffffff-no-rj">
+   <h6 class="text-light">
+
+IN
+
+Skip navigation
+Search
+
+
+
+Create
+
+
+Avatar image
+Make ₹10,000 to ₹20,000 without any degree after 12th in 30 days
+</h6>
+   <button class="threedot text-white">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-three-dots-vertical" viewBox="0 0 16 16">
+  <path d="M9.5 13a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0m0-5a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0m0-5a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0"/>
+</svg>
+      </button>
+
+
+</div>
+  <a href="https://youtube.com/@ragavinspire" class="text-white alink">
+Ragav Inspires
+</a>
+  <p class="text-white">
+
+
+•
+9.96K subscribers
+•
+19 videos
+</p>
+  </div>
+
+
+</div>
+<!-- .. -->
+</div>
+</div>
+
+</main>
+
+
+<script src="script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+
+</body>
+</html>

@@ -1,0 +1,325 @@
+.start-section{
+    display: flex;
+        
+}
+
+.input{
+ width: 500px;
+ height: 40px;
+  border-radius: 40px 0 0 40px;
+  border-color: 1px solid #c6c6c6;
+  box-shadow: inset 0 1px 2px #eee;
+  padding: 0 4px 0 16px;
+  cursor: text;
+}
+.search-btn{
+   
+    cursor: pointer;
+    
+      border-radius: 40px 0 0 40px;
+     
+}
+/* .inputBox{
+    
+  background-color: black;
+  color: white; 
+   transition: box-shadow 0.3s ease;
+
+
+}
+.input::placeholder{
+  color: gray; /* You can use any color */
+  /* opacity: 1;  Optional: ensures full visibility */
+
+/* } */ 
+
+input.inputBox.form-control {
+  background-color: black !important;
+  color: white !important;
+  border: 1px solid #ccc !important; /* Customize as needed */
+}
+
+input.inputBox.form-control::placeholder {
+  color: #cccccc !important;
+  opacity: 1;
+}
+.bi {
+  cursor: pointer;
+
+  
+}
+.category-bar {
+  background-color: #111;
+  white-space: nowrap;
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE 10+ */
+}
+
+.category-bar::-webkit-scrollbar {
+  display: none; /* Chrome, Safari */
+}
+
+.category-bar button {
+  color: #fff;
+  border-color: #444;
+  transition: background-color 0.3s ease;
+}
+
+
+/* Category Bar */
+.category-bar {
+  position: sticky;
+  top: 90px; /* Height of navbar */
+  z-index: 1040; /* Just below navbar */
+  background-color: black;
+  /* border-bottom: 1px solid #333; */
+  white-space: nowrap;
+  overflow-x: auto;
+  /* - overflow-x: auto enables horizontal scrolling
+ */
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.category-bar::-webkit-scrollbar {
+  display: none;
+}
+.category-bar button:hover {
+  background-color: #333;
+  border-color: #666;
+}
+.catbtn{
+    font-size: bolder;
+
+}
+
+.scrollnav{
+    display: block;
+}
+
+.bi:hover {
+  color: #ccc;
+}
+
+img.rounded-circle {
+  border: 2px solid #444;
+}
+.mic-btn{
+   
+   margin: 1em;
+   padding: .5em;
+   height: 40px;
+   width: 40px;
+   border-radius: 200px;
+   background-color: #333232;
+   border: none;
+   color: white;
+   
+}
+.navbar {
+  z-index: 1050; /* Bootstrap default for fixed navbars */
+}
+
+ .side-section {
+  position: fixed;
+  top: 70px; /* below navbar height */
+  left: 0;
+  width: 80px;
+  height: 100vh;
+  background-color: black;
+  z-index: 1040; /* lower than navbar */
+
+ 
+}
+.offcava{
+background-color: white;
+ color: #c6c6c6;
+}
+/* .youtube-logo{
+    width: 120px;
+} */
+ .navbar-toggler-icon {
+  filter: brightness(0) invert(1); /* Makes it white */
+}
+.inputBox{
+    padding-left: 20px;
+
+}
+.vido{
+    padding: 8em;
+}
+/* .grid{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+  
+    padding: 8em;
+    gap: 15px;
+    border-radius: 20px;
+} */
+.icon1{
+    width: 30px;
+    height: 30px;
+   
+}
+.alink{
+    text-decoration: none;
+    color: #c6c6c6;
+}
+.threedot{
+    background: none;
+    border: none;
+}
+.nav-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 20px;
+  font-size: 16px;
+  color: white;
+}
+
+.nav-item i {
+  font-size: 20px;
+}
+/* .video-card {
+  background-color: black;
+  padding: 25px;
+  border-radius: 8px;
+  transition: transform 0.2s ease;
+} */
+
+.video-card:hover {
+  transform: scale(1.02);
+}
+
+.side-section,.nav-item:hover {
+  background-color:gray;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.icon-img{
+  display: block;
+}
+
+.video-card {
+  width: 100%;
+  max-width: 320px;
+  margin: 10px;
+  font-family: Arial, sans-serif;
+}
+
+.thumbnail {
+  position: relative;
+  width: 100%;
+  height: 180px;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.thumbnail img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.thumbnail-text {
+  position: absolute;
+  bottom: 8px;
+  left: 8px;
+  background-color: rgba(0,0,0,0.7);
+  color: #fff;
+  padding: 4px 8px;
+  font-size: 14px;
+  border-radius: 4px;
+}
+
+.video-info {
+  margin-top: 8px;
+}
+
+.video-title {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0;
+  color: #000;
+}
+
+.channel-name {
+  font-size: 14px;
+  color: #555;
+  margin-top: 4px;
+}
+/* .promo-container {
+  width: 100%;
+
+} */
+
+/* .promo-image {
+  width: 100%;
+  height: 315px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  object-fit: cover;
+} */
+.promo-img{
+  /* width: 560px;
+  height: 315px; */
+   background-image: url("Create\ an\ image\ that.png");
+ background-size: cover;
+ border-radius: 10px;
+ position: relative;
+}
+.btn-primary {
+  background: black;
+  border: none;
+  color: #fff;
+  padding: 10px 20px;
+  font-weight: 600;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(63, 131, 248, 0.4);
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+ 
+  box-shadow: 0 0 15px rgba(63, 131, 248, 0.6);
+  transform: translateY(-2px);
+}
+.btn-primary {
+margin-left: 170px;
+margin-bottom: 2em;
+}
+.arrow{
+  position: absolute;
+  bottom: 10px;
+  right: 15px;
+ 
+  font-size: 2rem;
+  color:#111
+
+}
+.arrow:hover{
+  transition: all 34ms;
+transform: scale(1.1);
+
+}
+
+input::placeholder {
+  color: white;
+}
+ .mic-div{
+ position: relative;
+ display: none;
+
+
+ }
+ .mic-para{
+position: absolute;
+   top: 37px;
+   right: 490px;
+  background-color: gray;
+  padding: .5em;
+  width: max-content;
+  border-radius: 10px;
+
+ } 
